@@ -2,23 +2,29 @@
 const EN = {
   name: "Oleksandr Zhabitenko",
   role: "Junior Python Developer · Backend & Automation",
-  intro: "I build Python backends with FastAPI, work with PostgreSQL, deploy services in Docker and set up CI/CD. I also create Telegram bots and automate business processes. Currently working on a commercial project: server side, database, automated deployment and mass messaging.",
+  intro: "I build Python backends with FastAPI, work with PostgreSQL, deploy services in Docker and set up CI/CD. I build Telegram bots, AI automation on top of LLM APIs and MCP, and Jira integrations. I work on commercial projects end to end: backend, database and server deployment.",
   loc: "📍 Kryvyi Rih, Ukraine",
   open: "● Open to work",
   remote: "Remote / Hybrid",
   btnProj: "View projects",
   btnContact: "Contact me",
   hAbout: "About me",
-  about1: "I study Software Engineering at Kryvyi Rih Professional College (specialty 121). My main focus is <b>Python backend</b>: FastAPI, plain SQL, Docker, process automation and integrations with external APIs (Telegram, Binance).",
-  about2: "Besides pet projects, I'm working on a <b>commercial project</b> (under contract): server, database, CI/CD, Docker, and a Telegram bot with mass messaging and flexible settings. The code is under NDA, but I'm happy to discuss the architecture and decisions in an interview.",
+  about1: "I study Software Engineering at Kryvyi Rih Professional College (specialty 121). My main focus is <b>Python backend</b>: FastAPI, plain SQL, Docker, process automation and integrations with external APIs (Telegram, Jira, Binance, LLM providers).",
+  about2: "Besides pet projects, I do <b>commercial development</b>: <b>Jira Auto</b>, an AI system that turns Telegram requests into Jira tasks (code on GitHub), and a contract project under NDA (server, database, CI/CD, Telegram bot with mass messaging). Happy to walk through the architecture and decisions in an interview.",
   dtGoal: "Goal", ddGoal: "Junior Python Developer (Backend / Automation)",
-  dtExp: "Experience", ddExp: "Commercial project (contract, ongoing) + pet projects on GitHub",
+  dtExp: "Experience", ddExp: "2 commercial projects (ongoing) + pet projects on GitHub",
   dtEdu: "Education", ddEdu: "Professional Junior Bachelor, 2023 — 2027 (expected)",
   dtLang: "Languages", ddLang: "Ukrainian C1 · Russian C2 · English B1",
   hSkills: "Skills",
   sDb: "Databases", sAuto: "Automation", sData: "Data", sOther: "Other",
   soft: '<span class="tag">soft:</span> analytical thinking · fast learner · self-driven · attention to detail',
   hProj: "Projects",
+  pJt: "🤖 Jira Auto — AI task automation from Telegram to Jira (commercial)",
+  pJd: "A service for a company that works with its clients in Telegram. The manager dictates an assignment by voice: the bot transcribes it (Whisper), formats it into a task from a template and, after confirmation, creates it in Jira. Client messages from several Telegram accounts are collected automatically: an AI agent decides whether it's a new task, an update to an open one, or just a \"thanks\" that needs no action, and attaches the client's files. AI also reviews tasks \"In review\" against the template checklist, checks staff replies to clients against their tasks, and computes response-time stats.",
+  pJh1: "Own MCP server with tools (files, audio, Jira) + a tool-calling loop over any OpenAI-compatible API, no vendor SDKs",
+  pJh2: "Token optimization: a code-level filter for empty messages before the AI (15 → 4 calls per day of chat) and two-step routing via skills (2× fewer input tokens)",
+  pJh3: "Parsing of PDF / DOCX / XLSX, voice and video (ru+en), SQLite, Docker Compose, ~7.5k lines of Python",
+  pJn: "Telegram is read through my own MCP_TG core (one read-only session for multiple accounts, push delivery of new messages). The production version of the core isn't public yet.",
   p1t: "🔒 Commercial project — server platform + Telegram bot",
   p1n: "Built under contract, code is under NDA. Details available in an interview.",
   p1d: "Python server with an SQL database, Docker deployment on a server, CI/CD with automated deploys, a Telegram bot with flexible settings and mass messaging, and automation of the client's routine processes.",
@@ -31,7 +37,7 @@ const EN = {
   p5t: "Data parser & structurer",
   p5d: "Collects data via direct HTTP requests where possible and Selenium where browser emulation is needed; cleans and structures data for analysis.",
   hContact: "Contact",
-  cText: "Open to Junior Python Developer offers (backend, automation, Telegram bots)."
+  cText: "Open to Junior Python Developer offers (backend, automation, Telegram bots, AI integrations)."
 };
 
 const nodes = [...document.querySelectorAll("[data-i18n]")];
